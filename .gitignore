@@ -1,0 +1,12 @@
+# Compiled binary
+dupes-go
+
+# Runtime logs — contain file paths from actual usage
+logs/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
